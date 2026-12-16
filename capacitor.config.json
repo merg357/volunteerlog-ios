@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.volunteerlog",
+  "appName": "Volunteer Hours Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
